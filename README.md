@@ -1,15 +1,15 @@
 # PCB Redesign Portfolio — NVIDIA TB500C Carrier Board
 
 > **Role:** PCB Redesign Engineer  
-> **Board:** NVIDIA TB500C Carrier Board (Part No. 3049060, Rev. 13)  
+> **Board:** NVIDIA Carrier Board (Part No. 30*****, Rev. 13)  
 > **EDA Tool:** Cadence Allegro PCB Designer  
-> **Linked Schematic:** OrCAD (`nvidia-3049060-tb500c-cp-sch-10`)
+> **Linked Schematic:** OrCAD (`nvidia-30*****-tb500c-cp-sch-10`)
 
 ---
 
 ## Overview
 
-This repository documents a full PCB redesign of the NVIDIA TB500C carrier board, a high-complexity, multilayer board used in functional test (FT) and wafer sort configurations. The work involved analyzing the existing board design, verifying signal integrity constraints, updating component placement, and ensuring routing compliance across a dense, high-speed layout.
+This repository documents a full PCB redesign of the NVIDIA carrier board, a high-complexity, multilayer board used in functional test (FT) and wafer sort configurations. The work involved analyzing the existing board design, verifying signal integrity constraints, updating component placement, and ensuring routing compliance across a dense, high-speed layout.
 
 The board features:
 - **Multilayer stackup** with blind and buried vias
