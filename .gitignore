@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Cadence Allegro temp files
+*.lck
+*.jrl
+*.log
+allegro/
+
+# Excel temp files
+~$*.xlsx
+~$*.xls
+
+# Large binary source (optional — remove this line if you want to include the .brd)
+# *.brd
